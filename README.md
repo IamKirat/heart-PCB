@@ -4,15 +4,6 @@ A KiCad design for a light ornament with ten LEDs driven by a 555 timer and a 40
 
 ![PCB layout in KiCad](/heart-PCB/images/board-layout.png)
 
-## Project files
-
-- `heart_PCB.kicad_pro` — KiCad project settings
-- `heart_PCB.kicad_sch` — schematic source
-- `heart_PCB.kicad_pcb` — PCB source
-- `bom.csv` — bill of materials
-- `gerbers.zip` — Gerber and drill files
-
-
 ## Bill of Materials (BOM) & Cost Breakdown
 
 The LED chaser circuit uses a NE555 timer and CD4017 decade counter to create a sequential flashing LED pattern. A 50kΩ variable resistor controls the flashing speed.
@@ -79,6 +70,17 @@ The final manufacturing cost depends on the actual Gerber dimensions, finish, bo
 - Component footprints should be checked against the KiCad PCB design before purchasing.
 
 *Prices last checked: December 2026.*
+
+## Project files
+
+- `heart_PCB.kicad_pro` — KiCad project settings
+- `heart_PCB.kicad_sch` — schematic source
+- `heart_PCB.kicad_pcb` — PCB source
+- `bom.csv` — bill of materials
+- `gerbers.zip` — Gerber and drill files
+
+<img width="851" height="206" alt="image" src="https://github.com/user-attachments/assets/0feba5dc-8912-42b4-8cc4-8b6bad079a1f" />
+
 
 ## Board status
 
