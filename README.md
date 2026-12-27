@@ -4,6 +4,8 @@ A KiCad design for a light ornament with ten LEDs driven by a 555 timer and a 40
 
 ![PCB layout in KiCad](/heart-PCB/images/board-layout.png)
 
+<img width="602" height="590" alt="image" src="https://github.com/user-attachments/assets/7d501c25-1e3a-4bb1-914f-d50cd7e0cbd5" />
+
 ## Bill of Materials (BOM) & Cost Breakdown
 
 The LED chaser circuit uses a NE555 timer and CD4017 decade counter to create a sequential flashing LED pattern. A 50kΩ variable resistor controls the flashing speed.
