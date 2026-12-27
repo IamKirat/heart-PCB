@@ -2,7 +2,7 @@
 
 A KiCad design for a light ornament with ten LEDs driven by a 555 timer and a 4017 decade counter. The project includes the editable schematic and PCB, a BOM, and a Gerber archive.
 
-![PCB layout in KiCad](images/board-layout.png)
+![PCB layout in KiCad](/heart-PCB/images/board-layout.png)
 
 ## Project files
 
